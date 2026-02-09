@@ -1,0 +1,30 @@
+{
+  "name": "log-streaming-pipeline",
+  "version": "1.0.0",
+  "description": "Multi-step log streaming pipeline with real-time SSE, backpressure, and CLI tools",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "server": "tsx src/server/index.ts",
+    "producer": "tsx src/cli/producer.ts",
+    "consumer": "tsx src/cli/consumer.ts",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shriram-Vasudevan/log-streaming-pipeline.git"
+  },
+  "keywords": ["logging", "streaming", "sse", "pipeline", "backpressure"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shriram-Vasudevan/log-streaming-pipeline/issues"
+  },
+  "homepage": "https://github.com/Shriram-Vasudevan/log-streaming-pipeline#readme",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
